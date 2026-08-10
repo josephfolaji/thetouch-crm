@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "TheTouch CRM",
+    "slug": "thetouch-crm",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "thetouch",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.thetouch.crm",
+      "infoPlist": {
+        "NSContactsUsageDescription": "TheTouch CRM reads your contacts so you can track who you stay in touch with. No data leaves your device."
+      }
+    },
+    "android": {
+      "package": "com.thetouch.crm",
+      "permissions": ["android.permission.READ_CONTACTS"]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "TheTouch CRM reads your contacts so you can track who you stay in touch with. No data leaves your device."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#6366f1"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
